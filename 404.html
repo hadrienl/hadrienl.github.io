@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Polyvibe</title>
+<script>
+  // Vibe Manager is now Polyvibe: /vibe-manager/… lives on https://polyvibe.dev/….
+  (function () {
+    var p = location.pathname;
+    if (p === "/vibe-manager" || p.indexOf("/vibe-manager/") === 0) {
+      location.replace("https://polyvibe.dev" + (p.slice("/vibe-manager".length) || "/") + location.search + location.hash);
+    }
+  })();
+</script>
+<style>
+  body { font: 16px/1.5 -apple-system, system-ui, sans-serif; margin: 15vh auto; max-width: 32rem; padding: 0 16px; color: #1c1c1e; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #f2f2f7; background: #1c1c1e; } a { color: #64a8ff; } }
+</style>
+</head>
+<body>
+<p>This page does not exist. Vibe Manager is now <a href="https://polyvibe.dev/">Polyvibe</a>.</p>
+</body>
+</html>
