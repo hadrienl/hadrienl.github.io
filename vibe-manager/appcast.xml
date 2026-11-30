@@ -1,8 +1,359 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:vibe="https://hadrienl.github.io/vibe-manager/xml-namespaces/vibe">
   <channel>
-    <title>Vibe Manager</title>
-    <link>https://hadrienl.github.io/vibe-manager/appcast.xml</link>
+    <title>Polyvibe</title>
+    <link>https://polyvibe.dev/appcast.xml</link>
     <language>en</language>
+    <item>
+      <title>Polyvibe 1.0.0</title>
+      <link>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.0.0</link>
+      <sparkle:version>2018.1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <vibe:hostProtocol>1</vibe:hostProtocol>
+      <sparkle:fullReleaseNotesLink>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.0.0</sparkle:fullReleaseNotesLink>
+      <pubDate>Mon, 30 Nov 2026 18:00:08 GMT</pubDate>
+      <description><![CDATA[<h2>What’s Changed</h2>
+<ul>
+<li><p>fix(web-view): opening the sites’ keychain item never asks for a password (#662) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/665</p>
+</li>
+<li><p>fix(companion): the conversation’s title aligned on the leading edge (#663) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/664</p>
+</li>
+<li><p>fix: revue générale avant Polyvibe 1.0.0 by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/570</p>
+</li>
+<li><p>feat(web-view): tab groups as blocks, named on this Mac (#666) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/668</p>
+</li>
+<li><p>fix(conversation): rendre les liens locaux Codex cliquables by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/670</p>
+</li>
+<li><p>fix: convertir les gros collages de prompt en pièces jointes (#671) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/672</p>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: https://github.com/hadrienl/polyvibe-dev/compare/v1.0.0-rc.2…v1.0.0</p>
+]]></description>
+      <enclosure url="https://github.com/hadrienl/polyvibe-dev/releases/download/v1.0.0/Polyvibe-1.0.0.zip" length="41429954" type="application/octet-stream" sparkle:edSignature="fp5qWuoE77MkjNXXZ51xJOU3vfd1O7NowqitLfDuW1GdLZYyzIL2CBRVwUO1S5fSTquAn30o2o1hGjDsM3AsCQ=="/>
+    </item>
+    <item>
+      <title>Polyvibe 1.0.0-rc.3</title>
+      <link>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.0.0-rc.3</link>
+      <sparkle:version>2018</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-rc.3</sparkle:shortVersionString>
+      <sparkle:channel>unstable</sparkle:channel>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <vibe:hostProtocol>1</vibe:hostProtocol>
+      <sparkle:fullReleaseNotesLink>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.0.0-rc.3</sparkle:fullReleaseNotesLink>
+      <pubDate>Mon, 30 Nov 2026 13:38:51 GMT</pubDate>
+      <description><![CDATA[<h2>What’s Changed</h2>
+<ul>
+<li><p>fix(web-view): opening the sites’ keychain item never asks for a password (#662) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/665</p>
+</li>
+<li><p>fix(companion): the conversation’s title aligned on the leading edge (#663) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/664</p>
+</li>
+<li><p>fix: revue générale avant Polyvibe 1.0.0 by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/570</p>
+</li>
+<li><p>feat(web-view): tab groups as blocks, named on this Mac (#666) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/668</p>
+</li>
+<li><p>fix(conversation): rendre les liens locaux Codex cliquables by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/670</p>
+</li>
+<li><p>fix: convertir les gros collages de prompt en pièces jointes (#671) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/672</p>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: https://github.com/hadrienl/polyvibe-dev/compare/v1.0.0-rc.2…v1.0.0-rc.3</p>
+]]></description>
+      <enclosure url="https://github.com/hadrienl/polyvibe-dev/releases/download/v1.0.0-rc.3/Polyvibe-1.0.0-rc.3.zip" length="41430098" type="application/octet-stream" sparkle:edSignature="sZDIRvfoHLTU0RZ2m44dtZuyu1DNyJrVuO25Oahv7biLGJqtQzEMV+N57S8hWs1mnZ3Qg5XYLkKQ5wkSwtr/CA=="/>
+    </item>
+    <item>
+      <title>Polyvibe 1.0.0-rc.2</title>
+      <link>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.0.0-rc.2</link>
+      <sparkle:version>1969</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-rc.2</sparkle:shortVersionString>
+      <sparkle:channel>unstable</sparkle:channel>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <vibe:hostProtocol>1</vibe:hostProtocol>
+      <sparkle:fullReleaseNotesLink>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.0.0-rc.2</sparkle:fullReleaseNotesLink>
+      <pubDate>Sat, 28 Nov 2026 09:24:48 GMT</pubDate>
+      <description><![CDATA[<h2>Vibe Manager devient Polyvibe</h2>
+<ul>
+<li><p><strong>Nouveau nom, nouvelle icône.</strong> Vibe Manager s’appelle désormais Polyvibe. Sa nouvelle icône montre trois agents dont les ondes se croisent. Le compagnon iPhone devient Polyvibe Companion.</p>
+</li>
+<li><p><strong>Nouveau site :</strong> https://polyvibe.dev, avec la documentation. Le code source est sur <code>hadrienl/polyvibe-dev</code>, et les anciens liens vers <code>hadrienl/vibe-manager</code> y mènent toujours.</p>
+</li>
+<li><p><strong>Rien à faire de votre côté.</strong> Les mises à jour continuent d’arriver automatiquement. Vos sessions, réglages, notes, thèmes, avatars et chiffres d’utilisation sont conservés, ainsi que les autorisations déjà données à l’app dans macOS.</p>
+</li>
+<li><p><strong>Polyvibe repart à 1.0.0 et suit Vibe Manager 1.1.1.</strong> Cette première version réunit tout ce qui était prévu pour la 1.2, ainsi qu’une fenêtre sans colonne de droite.</p>
+</li>
+</ul>
+<h2>Nouveautés</h2>
+<ul>
+<li><p><strong>Plus de colonne de droite.</strong> La conversation, le terminal et la vue web prennent toute la largeur de la fenêtre. Ce que la colonne contenait est passé ailleurs : l’agent et l’utilisation dans la barre d’état de la session, les notes dans la barre d’outils, l’activité dans les moments clés de la vue d’ensemble. (#572, #574, #575, #578)</p>
+</li>
+<li><p><strong>Antigravity, troisième agent.</strong> Antigravity CLI (<code>agy</code>) rejoint Claude Code et Codex : modèles de votre compte, reprise exacte de la conversation, mode d’approbation Manuel ou Automatique dans les Réglages. Il peut aussi piloter un endpoint personnalisé (Réglages › Endpoints › Piloté par), sans connexion Google. Ses outils s’affichent dans la conversation comme ceux des deux autres : commande et sortie, lecture, modification avec son diff, recherche web, outil MCP, question, sous-agent. Son utilisation et son quota sont suivis comme pour les autres agents, et un tour arrêté par une erreur ou par un quota atteint s’affiche dans la conversation, avec la date de réinitialisation du quota. La permission d’une commande se donne depuis sa carte : une fois, toujours pour les commandes qui commencent pareil (dans cette session ou partout), ou refuser. (#538, #541, #561, #585, #599, #615)</p>
+</li>
+<li><p><strong>Répondre à un passage de la conversation</strong>, comme dans un fil de discussion. Au survol d’un paragraphe de l’agent, un bouton Répondre apparaît à sa fin. Une sélection propose « Répondre à la sélection », et vos propres messages ont aussi leur Répondre. Le passage s’affiche au-dessus du champ de saisie (✕ ou Échap pour l’enlever), puis en tête de votre message, et l’agent le reçoit mot pour mot. Un clic sur le passage remonte au message d’origine, et « Revenir à ta réponse » vous ramène. (#565)</p>
+</li>
+<li><p><strong>Signets et vue d’ensemble.</strong> Au survol d’un paragraphe, d’un titre, d’un élément de liste ou d’une ligne de code, un signet apparaît dans la marge de gauche : un clic le pose ou le retire, ⌘B aussi. Un long message peut en porter plusieurs, et chacun ramène à son passage. À droite, à la place de la barre de défilement, toute la conversation est dessinée en petit. Un clic ou un glisser y mène, et chaque signet y est un trait qui montre le début du message au survol. La vue d’ensemble se désactive dans Réglages › Conversation. (#567, #594, #596)</p>
+</li>
+<li><p><strong>Moments clés.</strong> La vue d’ensemble marque d’une icône les moments de la session : signets, commits, push, branches et worktrees créés, tickets et pull requests créés ou fusionnés, tests, questions et plans, erreurs et tours interrompus, et vos propres messages. Les filtres en haut choisissent les types affichés. Au survol, un aperçu dit ce qui s’est passé et quand ; au clic, la conversation y remonte. ⌥⌘J et ⌥⌘K vont au moment suivant ou précédent. Les mêmes icônes apparaissent dans la marge, à côté de leur message. (#572, #608, #654)</p>
+</li>
+<li><p><strong>L’utilisation et son coût dans la barre d’état.</strong> Le bouton Utilisation affiche le contexte et le coût de la session, par exemple « ◔ 55 % · 4,82 $ ». Un clic ouvre le détail : coût par modèle, temps d’exécution, jetons, réponses. Le coût est un équivalent API, calculé aux tarifs publics des modèles. Un modèle dont le tarif est inconnu est signalé, jamais compté comme gratuit. Chez une coordinatrice, le total de ses sessions enfants s’ajoute, avec le détail de chacune. La fenêtre Utilisation gagne une colonne Coût. (#574, #606)</p>
+</li>
+<li><p><strong>Les quotas de chaque compte.</strong> Le bouton Quotas de la barre d’outils montre par un cadran la limite la plus proche, tous comptes confondus : vert, orange à partir de 80 %, rouge à la limite. Son panneau donne, pour chaque compte de Claude Code, Codex et Antigravity, le plan, chaque limite avec sa réinitialisation, l’équivalent API des 30 derniers jours et un lien vers la page d’utilisation du fournisseur. Dans Réglages › Général › Quotas et coûts, choisissez d’afficher les quotas en Utilisé ou en Restant, et la devise des coûts. (#599)</p>
+</li>
+<li><p><strong>Comptes de secours.</strong> Quand le compte d’une session atteint sa limite, la session peut continuer d’elle-même sur un autre compte. Dans Réglages › Comptes de secours, choisissez au moins deux comptes et leur ordre de priorité. La session passe au premier compte disponible avec une copie de la conversation, et une ligne l’annonce : « Limite de Claude Code atteinte (…), suite sur Codex ». Désactivé par défaut. (#600)</p>
+</li>
+<li><p><strong>L’agent dans la barre d’état.</strong> Un menu, avant Effort, montre l’agent de la session, son état et l’historique de ses changements. « Changer pour » liste les modèles de chaque agent et ouvre le changement d’agent sur celui choisi. Un alias de Claude Code (opus, sonnet…) y porte le nom du modèle que lui donnent vos réglages Claude Code. (#575)</p>
+</li>
+<li><p><strong>Les notes dans la barre d’outils.</strong> Le bouton Notes ouvre les notes de la session dans un panneau, qui se détache en fenêtre flottante. Cette fenêtre suit la session sélectionnée. ⌥⌘N les ouvre au clavier. Les notes n’ont plus de limite de taille. (#578)</p>
+</li>
+<li><p><strong>Simulateurs, émulateurs et téléphones Android dans la vue web.</strong> Un nouveau bouton liste les simulateurs iOS et les émulateurs Android démarrés, ainsi que les téléphones Android branchés au Mac, en USB ou en Wi-Fi déjà appairé. Chacun s’ouvre dans un onglet et se pilote à la souris. L’agent peut aussi en ouvrir un lui-même. (#480, #526)</p>
+</li>
+<li><p><strong>Changer d’agent ou de modèle sans perdre le fil.</strong> Le dialogue propose trois choix : continuer la conversation, en ouvrir une nouvelle avec l’historique complet, ou en ouvrir une avec un résumé que vous modifiez avant l’envoi. Avec l’historique, le nouvel agent lit la copie de la conversation sans demander d’autorisation, et sans pouvoir la modifier. (#539, #583)</p>
+</li>
+<li><p><strong>Les onglets de la vue web dans une barre latérale, en groupes.</strong> Le bouton à gauche de l’adresse, ou ⇧⌘S, ouvre les onglets de la session dans une barre latérale par-dessus la page, avec leurs titres entiers. Une page ouverte par une autre rejoint son groupe, et les liens du ticket ont le leur. Épinglés vient en tête : le ticket, puis vos onglets épinglés. Glissez un onglet pour le déplacer, le grouper ou l’épingler. (#536, #648)</p>
+</li>
+<li><p><strong>Bouton Exécuter sur les commandes `! …`.</strong> Quand l’agent écrit sur une ligne une commande pour le mode shell, un clic la lance, à côté de Copier. Un lien vers un script <code>.command</code> local devient un bouton, qui demande confirmation avant de lancer le script. (#548)</p>
+</li>
+<li><p><strong>Codex : mode d’autorisation automatique.</strong> Réglages › Agents › Codex › Manuel / Automatique, pour Codex, ses comptes supplémentaires et les endpoints qu’il pilote. Le mode Automatique utilise « Approve for me » de Codex et garde le sandbox.</p>
+</li>
+<li><p><strong>Une nouvelle session repropose le dernier agent utilisé dans le dossier choisi.</strong> (#534)</p>
+</li>
+<li><p><strong>Le son d’alerte se sent aussi sur le trackpad :</strong> son rythme y est joué en même temps que le son. Vous pouvez le désactiver dans Réglages › Notifications. (#555)</p>
+</li>
+<li><p><strong>Un bouton pour revenir en bas.</strong> Dès que vous remontez dans la conversation, une flèche ↓ ramène à la fin. Quand des messages arrivent pendant que vous lisez plus haut, elle devient « N nouveaux messages ». (#619)</p>
+</li>
+<li><p><strong>Les messages entre sessions se replient.</strong> Les nouvelles que Polyvibe envoie à une coordinatrice, et les consignes d’une coordinatrice à ses sessions enfants, ne s’affichent plus comme vos propres messages : une ligne repliée dit qui les envoie, et se déplie sur le texte reçu par l’agent.</p>
+</li>
+</ul>
+<h2>Compagnon iPhone (alpha)</h2>
+<ul>
+<li><p>Miroir en direct des simulateurs, des émulateurs et des téléphones Android du Mac, en plein écran et tactile. (#480, #526)</p>
+</li>
+<li><p>Les réponses de l’agent affichent leurs blocs de code avec un bouton Copier, et un bouton Exécuter pour une commande <code>! …</code>. (#548)</p>
+</li>
+<li><p>La conversation reste chargée quand vous passez à la vue web ou aux appareils : elle ne se recharge plus au retour.</p>
+</li>
+<li><p><strong>Quotas :</strong> le cadran des quotas du Mac apparaît en haut de la liste des sessions. Il ouvre le détail de chaque compte : limites, réinitialisations, équivalent API sur 30 jours. (#630)</p>
+</li>
+<li><p><strong>Utilisation :</strong> sous le titre de la conversation, le contexte et le coût de la session, avec le total des sessions enfants d’une coordinatrice. Le menu « … » ouvre le détail. (#631)</p>
+</li>
+<li><p>Les messages entre sessions s’y replient aussi sur une ligne.</p>
+</li>
+<li><p><strong>Répondre à un passage :</strong> l’icône en fin de réponse de l’agent, ou « Répondre » sur un texte sélectionné, cite le passage au-dessus du champ, comme sur le Mac. Toucher une citation ramène au message d’origine. (#633)</p>
+</li>
+<li><p>L’heure de chaque message, et un séparateur au premier message de chaque jour : Aujourd’hui, Hier ou la date. (#632)</p>
+</li>
+<li><p>Une nouvelle session propose le dernier agent utilisé dans le dossier choisi, comme sur le Mac. (#634)</p>
+</li>
+</ul>
+<h2>Corrections</h2>
+<ul>
+<li><p>Codex : un message envoyé pendant que l’agent travaille rejoint le tour en cours, au lieu d’attendre la fin du tour.</p>
+</li>
+<li><p>Codex : vous pouvez autoriser ou refuser depuis la conversation une saisie dans un terminal (Entrée, <code>/exit</code>). La carte montre le terminal visé et le texte envoyé.</p>
+</li>
+<li><p>Codex : une permission que la revue automatique approuve d’elle-même n’affiche plus de carte ni de badge « attend ». Un tour arrêté par une erreur, comme un quota épuisé, se termine et affiche le message de Codex. Le panneau de changement de modèle qui suit s’ouvre.</p>
+</li>
+<li><p>Codex : une question posée pendant que l’agent travaille reste visible au-dessus du champ de saisie, et le bouton Questions ouvre son formulaire dans le terminal. Une fois répondue, elle quitte aussitôt les demandes en attente, sans attendre la fin du tour. (#625)</p>
+</li>
+<li><p>Claude Code 2.1.325 : vous pouvez de nouveau accepter ou refuser depuis la conversation une confirmation d’un serveur MCP aux lignes longues.</p>
+</li>
+<li><p>Claude Code : vous pouvez de nouveau répondre depuis la carte à une question dont l’aperçu dépasse la liste des choix. Une réponse ne compte comme envoyée qu’une fois le dialogue fermé. Sinon, la session s’ouvre en vue terminal. (#558)</p>
+</li>
+<li><p>Claude Code : une session reste « en cours » tant qu’un sous-agent lancé en arrière-plan travaille, au lieu de passer au repos à la fin du tour. Vous pouvez lui écrire pendant ce temps, et la notification part quand tout le travail est fini. (#532)</p>
+</li>
+<li><p>Les réponses depuis une carte passent mieux : une question dont une option contient un emoji, un agent lent à lire la touche sur un Mac chargé, une confirmation MCP dans un terminal étroit ou ouvert depuis longtemps, un écran que Claude Code redessine pendant la lecture. (#563, #564, #580, #650, #653)</p>
+</li>
+<li><p>Codex : la permission de Computer Use pour une app se donne depuis sa carte, et une permission que Codex a réglée sans dialogue ne reste plus en tête des demandes. (#603, #637)</p>
+</li>
+<li><p>Un clic droit sur un lien de la conversation ne fige plus l’app. (#553)</p>
+</li>
+<li><p>Les pages de la vue web ne restent plus grises après un changement d’écrans : une page qui ne se dessine plus est remplacée d’elle-même, à la même adresse. (#613)</p>
+</li>
+<li><p>Replier un groupe de la barre latérale groupée par projet ne devrait plus faire quitter l’app.</p>
+</li>
+<li><p>Dans la conversation, le pointeur ne repasse plus en curseur de texte sur les boutons et les liens.</p>
+</li>
+<li><p>Toutes les infobulles s’affichent de la même façon, sans délai, y compris sur le bouton de la barre latérale.</p>
+</li>
+<li><p>Polyvibe consomme moins de processeur au repos quand des sessions attendent de redémarrer après une mise à jour de leur agent, et lit bien plus vite ses chiffres d’utilisation. (#601, #602)</p>
+</li>
+</ul>
+<h2>À savoir avant de mettre à jour</h2>
+<ul>
+<li><p><strong>Numéro de version :</strong> la fenêtre de mise à jour propose Polyvibe 1.0.0 alors que vous avez Vibe Manager 1.1.1. C’est bien une version plus récente : la numérotation repart à zéro avec le nouveau nom.</p>
+</li>
+<li><p><strong>Nom du dossier de l’app :</strong> une copie déjà installée se met à jour sur place et garde son nom de fichier, <code>Vibe Manager.app</code>. Son nom dans le Dock, ses menus et ses fenêtres deviennent Polyvibe. Un nouveau téléchargement s’appelle <code>Polyvibe.app</code>.</p>
+</li>
+<li><p><strong>Ce qui garde l’ancien nom :</strong> le dossier des données de l’app, les journaux de diagnostic (<code>~/Library/Logs/Vibe Manager</code>), les éléments du trousseau, les variables <code>VIBE_*</code> et <code>TERM_PROGRAM=VibeManager</code>, et les noms des serveurs MCP donnés aux agents (<code>vibe-browser</code>, <code>vibe-sessions</code>). Vos scripts et les autorisations de vos agents continuent de fonctionner.</p>
+</li>
+<li><p><strong>Son de notification :</strong> sa copie dans <code>~/Library/Sounds</code> s’appelle désormais « Polyvibe – <son> », et l’ancienne, « Vibe Manager – <son> », est supprimée. Si vous l’aviez choisie ailleurs, dans les Réglages Système par exemple, choisissez la nouvelle.</p>
+</li>
+<li><p><strong>Ce qui disparaît avec la colonne de droite :</strong> les sections Git, Prompt initial et Coordination, les résumés d’activité et leur réglage, le réglage « Ouvrir les fichiers modifiés avec », et les raccourcis ⌥⌘I et ⌥⌘3.</p>
+</li>
+<li><p><strong>Signalement automatique des réponses bloquées :</strong> quand une réponse à un agent ne passe pas, Polyvibe crée une issue <code>bug</code> publique sur <code>hadrienl/polyvibe-dev</code>, avec votre compte GitHub si <code>gh</code> est connecté. Elle contient le texte du terminal, la question et la réponse choisie. Les identifiants courants sont masqués. (#558)</p>
+</li>
+<li><p><strong>Coûts et quotas :</strong> Polyvibe télécharge au plus une fois par jour la liste publique des tarifs des modèles, et le taux de change de la BCE si vous choisissez une autre devise que le dollar. Rien sur vous n’est envoyé. Les quotas sont demandés à la CLI de chaque agent, sans appeler de modèle ni consommer de tour. Rien de tout cela n’a lieu si le suivi de l’utilisation est désactivé (Réglages › Confidentialité).</p>
+</li>
+<li><p><strong>Comptes de secours :</strong> ils demandent le suivi de l’utilisation. La bascule n’a lieu que si la limite dure encore plus de 15 minutes, que rien n’est tapé dans le champ de saisie et qu’aucun travail ne tourne en arrière-plan (serveur de développement, sous-agent). Sinon, la session reste arrêtée sur sa limite.</p>
+</li>
+<li><p><strong>Changement d’agent avec l’historique :</strong> les copies des journaux de conversation restent sur ce Mac, dans les données de l’app, jusqu’à ce que vous les supprimiez. Elles peuvent contenir des informations sensibles. Une bascule vers un compte de secours en crée aussi.</p>
+</li>
+<li><p><strong>Téléphone Android :</strong> adb doit être installé, avec Android Studio ou Homebrew, et le téléphone doit avoir autorisé le Mac. Polyvibe copie sur le téléphone le serveur de scrcpy (licence Apache 2.0) et l’en retire à l’arrêt.</p>
+</li>
+<li><p><strong>Antigravity :</strong> la permission d’une commande se donne depuis la conversation ; ses autres demandes et ses questions se répondent encore dans la vue terminal. Pas de second compte : son authentification est partagée dans le trousseau.</p>
+</li>
+<li><p><strong>Compagnon iPhone :</strong> le miroir des appareils, les quotas, l’utilisation, les réponses à un passage et l’agent proposé par dossier demandent Polyvibe 1.0.0 sur le Mac et la dernière version du compagnon sur l’iPhone (TestFlight).</p>
+</li>
+</ul>
+<h2>What’s Changed</h2>
+<ul>
+<li><p>Nouvelle session : reproposer le dernier agent utilisé dans le dossier (#534) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/535</p>
+</li>
+<li><p>feat(codex): ajouter le mode d’autorisation automatique aux réglages des agents by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/543</p>
+</li>
+<li><p>fix(codex): transmettre les messages au tour actif sans attendre sa fin by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/544</p>
+</li>
+<li><p>fix(codex): autoriser les saisies terminal depuis la conversation by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/542</p>
+</li>
+<li><p>fix(codex): taire les permissions en revue automatique et terminer le tour arrêté par une erreur by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/545</p>
+</li>
+<li><p>feat(agents): choisir le contexte au changement d’agent ou de modèle (#539) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/540</p>
+</li>
+<li><p>Bouton Exécuter sur les blocs de commande « ! … » (#548) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/549</p>
+</li>
+<li><p>Bouton Exécuter : corrections de la revue (#548) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/550</p>
+</li>
+<li><p>feat(#480): simulateurs et émulateurs dans la vue web, miroir tactile sur iPhone by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/520</p>
+</li>
+<li><p>Vue web : onglets en liste déroulante, titres entiers, onglets épinglés (#536) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/537</p>
+</li>
+<li><p>fix(agents): confirmation MCP aux lignes tronquées (Claude Code 2.1.325) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/552</p>
+</li>
+<li><p>feat(#526): miroir d’un téléphone Android branché au Mac by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/551</p>
+</li>
+<li><p>fix: avoid blocking native menus on conversation links (#553) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/554</p>
+</li>
+<li><p>feat(antigravity): ajouter Antigravity CLI aux agents pris en charge (#538) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/547</p>
+</li>
+<li><p>fix: render local command links as launch buttons by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/557</p>
+</li>
+<li><p>feat: play the alert sound’s rhythm on the trackpad (#555) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/556</p>
+</li>
+<li><p>fix: recover and report failed agent interactions (#558) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/559</p>
+</li>
+<li><p>fix(build): signer les ponts d’appareils hors du bundle (ui-smoke rouge depuis #520) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/560</p>
+</li>
+<li><p>feat(antigravity): rendu de chaque outil d’agy dans la conversation (#561) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/562</p>
+</li>
+<li><p>feat(conversation): reply to a paragraph or a selection, in the thread (#565) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/566</p>
+</li>
+<li><p>Conversation : signets dans la marge et vue d’ensemble (#567) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/569</p>
+</li>
+<li><p>feat(conversation): fold the messages sessions send each other by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/568</p>
+</li>
+<li><p>feat(#572): moments clés dans la bande, à la place de la section Activité by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/576</p>
+</li>
+<li><p>perf(#567): défilement fluide depuis la vue d’ensemble by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/573</p>
+</li>
+<li><p>feat(usage): the usage in the status bar, and a computed cost (#574) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/577</p>
+</li>
+<li><p>fix(#567): aperçu des signets, suite de la revue by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/591</p>
+</li>
+<li><p>#572 : suites de la revue by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/592</p>
+</li>
+<li><p>#572 : filtres de la bande en mode étroit by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/595</p>
+</li>
+<li><p>feat: the agent in the status bar (#575) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/579</p>
+</li>
+<li><p>Notes dans la barre d’outils, et plus de colonne de droite (#578) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/593</p>
+</li>
+<li><p>ci: three parts at once, with Xcode’s compilation cache by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/610</p>
+</li>
+<li><p>#599 : Quotas — usage et quota de chaque compte, bouton du header, devise by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/604</p>
+</li>
+<li><p>fix(#613): pages grises après un blocage du processus GPU de WebKit by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/614</p>
+</li>
+<li><p>fix(conversation): afficher le formulaire des questions asynchrones Codex by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/611</p>
+</li>
+<li><p>#575 : suites de la revue by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/607</p>
+</li>
+<li><p>#596 : bande de 160 pt au plus, collée au bord droit by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/597</p>
+</li>
+<li><p>fix(sidebar): a folded group holds no rows by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/612</p>
+</li>
+<li><p>feat(conversation): l’aperçu de la bande aussi sur les icônes de la marge (#608) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/609</p>
+</li>
+<li><p>fix(toolbar): one popover for the simulators and the notes, closed in one click by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/616</p>
+</li>
+<li><p>fix(ui): the + last of the toolbar, and one kind of tooltip everywhere by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/617</p>
+</li>
+<li><p>feat(#606): usage d’une coordinatrice avec le total de ses sessions enfants by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/618</p>
+</li>
+<li><p>Fil : un bouton pour revenir en bas, toujours là quand on a remonté (#619) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/620</p>
+</li>
+<li><p>fix(conversation): the right pointer over buttons and links by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/621</p>
+</li>
+<li><p>perf(#601): redémarrages pour mise à jour en attente sans relire écran ni transcript by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/623</p>
+</li>
+<li><p>perf(#602): journal d’usage lu de façon incrémentale, dates sans formateur par date by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/622</p>
+</li>
+<li><p>fix(#625): Codex — une question asynchrone répondue quitte « Demandes en attente » by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/626</p>
+</li>
+<li><p>feat(#600): bascule automatique vers un compte de secours à la limite by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/624</p>
+</li>
+<li><p>fix(#615): un tour d’Antigravity arrêté par une erreur s’affiche, lu dans sa base by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/629</p>
+</li>
+<li><p>feat(#630): les quotas de chaque compte sur l’iPhone by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/635</p>
+</li>
+<li><p>fix(#585): a null in Antigravity’s status no longer loses the activity by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/627</p>
+</li>
+<li><p>fix(#583): l’agent qui reprend une conversation peut lire sa copie by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/628</p>
+</li>
+<li><p>feat: Vibe Manager becomes Polyvibe (ADR 0046) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/598</p>
+</li>
+<li><p>feat(#631): usage des sessions et des coordinatrices sur iPhone by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/636</p>
+</li>
+<li><p>docs(site): the home’s main capture without the right column by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/638</p>
+</li>
+<li><p>test(ui-smoke): the toolbar’s edge measured on its last button by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/639</p>
+</li>
+<li><p>feat(#632): heure des messages et séparateurs de jour sur iPhone by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/640</p>
+</li>
+<li><p>perf: avoid bookmark menu invalidations on conversation updates (#588) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/642</p>
+</li>
+<li><p>feat(conversation): des signets par paragraphe et ligne de code (#594) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/641</p>
+</li>
+<li><p>fix(codex): answer Computer Use’s permission from its card (#603) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/647</p>
+</li>
+<li><p>fix(codex): follow the session’s own rollout whenever it was created (#637) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/645</p>
+</li>
+<li><p>fix(requests): answer MCP confirmations in narrow or long-lived terminals by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/644</p>
+</li>
+<li><p>fix(terminal): read an agent’s screen only between synchronized frames (#580) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/646</p>
+</li>
+<li><p>Vue web : barre latérale d’onglets verticale avec groupes automatiques (#648) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/649</p>
+</li>
+<li><p>feat(#633): répondre à un passage depuis l’iPhone by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/643</p>
+</li>
+<li><p>fix(browser): tab sidebar edge drawn across its middle (#648) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/652</p>
+</li>
+<li><p>feat(companion): propose the folder’s last agent on the phone’s new session (#634) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/651</p>
+</li>
+<li><p>feat(conversation): les messages de l’utilisateur comme moments clés (#654) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/655</p>
+</li>
+<li><p>fix(conversation): la bande d’aperçu descend jusqu’en bas du panneau (#656) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/657</p>
+</li>
+<li><p>fix(requests): an emoji’s variation selector, and an agent slow to read its key (#650, #653) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/658</p>
+</li>
+<li><p>fix(activity): a session stays at work while a background sub-agent runs (#532) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/659</p>
+</li>
+<li><p>feat(antigravity): répondre à la permission d’une commande depuis la carte (#541) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/660</p>
+</li>
+<li><p>fix(release): name the release files Polyvibe-<version> by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/661</p>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: depuis Vibe Manager 1.1.1 (23a6f111)…83820f73</p>
+]]></description>
+      <enclosure url="https://github.com/hadrienl/polyvibe-dev/releases/download/v1.0.0-rc.2/Polyvibe-1.0.0-rc.2.zip" length="41254505" type="application/octet-stream" sparkle:edSignature="TgUQBNnwHhPzzsodLdfHBqJ4es72SPJX+NA7kYTPYqNorBj3h3ocDxEsufgjpFTRYp4Xyzb4xVrAvQqDfbVDCA=="/>
+    </item>
   </channel>
 </rss>
