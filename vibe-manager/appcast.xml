@@ -5,6 +5,61 @@
     <link>https://polyvibe.dev/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Polyvibe 1.1.0-rc.1</title>
+      <link>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.1.0-rc.1</link>
+      <sparkle:version>2054</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-rc.1</sparkle:shortVersionString>
+      <sparkle:channel>unstable</sparkle:channel>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <vibe:hostProtocol>1</vibe:hostProtocol>
+      <sparkle:fullReleaseNotesLink>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.1.0-rc.1</sparkle:fullReleaseNotesLink>
+      <pubDate>Fri, 04 Dec 2026 12:40:53 GMT</pubDate>
+      <description><![CDATA[<h2>Nouveautés</h2>
+<ul>
+<li><p><strong>Aparté.</strong> Un bouton à côté des notes ouvre une conversation éphémère qui connaît toute la session, et dont rien ne retourne à la session. Le formulaire de l’agent, vos choix et votre brouillon restent en place. « Aparté » cite aussi un passage, à côté de « Répondre », et « En parler en aparté » accompagne les questions, les permissions et les plans. Un aparté lit le projet sans le modifier. Le ranger ne l’efface pas ; la corbeille, la fermeture ou l’archivage de la session et la fermeture de l’app l’effacent. Disponible avec Claude Code et Codex. (#677)</p>
+</li>
+<li><p><strong>Les panneaux de la barre d’outils se redimensionnent et s’arrachent.</strong> Les notes, l’aparté et les simulateurs se tirent par leurs bords et gardent leur taille. Tirez l’en-tête, ou le bouton lui-même, pour en faire une fenêtre flottante ; la fermer la remet sous son bouton. (#677)</p>
+</li>
+<li><p><strong>L’utilisation d’un dossier.</strong> Dans la barre latérale groupée par dossier, un anneau au survol de l’en-tête ouvre l’utilisation et le coût équivalent API du projet depuis le début : sous-dossiers, worktrees, sessions déléguées et archivées compris. (#673)</p>
+</li>
+<li><p><strong>Une session coupée par sa limite reprend seule.</strong> Quand le quota revient, et qu’aucun compte de secours ne l’a reprise, la session repart d’elle-même. Une ligne au-dessus du champ de message annonce l’heure, avec Annuler. Activé par défaut, dans Réglages › Comptes de secours. (#681)</p>
+</li>
+<li><p><strong>Se reconnecter depuis les quotas.</strong> Un compte déconnecté est signalé comme tel dans les panneaux Quotas et Utilisation, qui proposent de se connecter. (#678)</p>
+</li>
+<li><p><strong>Des notifications en bas à droite.</strong> Les bandeaux pleine largeur deviennent des cartes empilées, qui ne déplacent plus la session. Celles qui concernent une autre session proposent « Ouvrir la session ». (#675)</p>
+</li>
+</ul>
+<h2>À savoir</h2>
+<ul>
+<li><p>Les jetons d’un aparté ne sont pas comptés dans l’utilisation de la session.</p>
+</li>
+<li><p>Un réglage de connexion placé dans le <code>settings.json</code> de Claude Code (clé d’API, Bedrock) n’est pas repris par l’aparté.</p>
+</li>
+<li><p>Claude Code reprend parfois seul après une limite ; Polyvibe attend trois minutes de plus pour le laisser passer d’abord.</p>
+</li>
+</ul>
+<h2>What’s Changed</h2>
+<ul>
+<li><p>feat(usage): cumulative project usage in sidebar folders by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/674</p>
+</li>
+<li><p>feat: replace notification banners with bottom-right toasts (#675) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/676</p>
+</li>
+<li><p>feat(quota): tell a signed-out account and offer to sign in where its quota shows (#678) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/679</p>
+</li>
+<li><p>feat: aside — a throwaway conversation beside the session’s (#677) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/680</p>
+</li>
+<li><p>Quotas : une session coupée par la limite reprend seule (#681) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/682</p>
+</li>
+<li><p>feat: resize and pull off the toolbar’s popovers (#677) by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/683</p>
+</li>
+<li><p>chore(release): prepare 1.1.0-rc.1 by @hadrienl in https://github.com/hadrienl/polyvibe-dev/pull/684</p>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: https://github.com/hadrienl/polyvibe-dev/compare/v1.0.0…v1.1.0-rc.1</p>
+]]></description>
+      <enclosure url="https://github.com/hadrienl/polyvibe-dev/releases/download/v1.1.0-rc.1/Polyvibe-1.1.0-rc.1.zip" length="42004650" type="application/octet-stream" sparkle:edSignature="4SudHXMVKMi6RtgVo8ikKhC8rXLwSIhmlx1pO1IcCE/MT3HJX4RPXvjdmJZGKzVlZF5ou+co7vsCxQt4WK86CQ=="/>
+    </item>
+    <item>
       <title>Polyvibe 1.0.0</title>
       <link>https://github.com/hadrienl/polyvibe-dev/releases/tag/v1.0.0</link>
       <sparkle:version>2018.1</sparkle:version>
